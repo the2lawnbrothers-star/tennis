@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tennis</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .tennis-ball {
+            width: 200px;
+            height: 200px;
+            border: 5px solid lime;
+            border-radius: 50%;
+            margin: 20px auto;
+            box-shadow: 0 0 20px lime;
+        }
+
+        img {
+            width: 200px;
+            margin-left: 10px;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+        }
+
+        section {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Tennis</h1>
+
+<!-- Anchor Navigation -->
+<h2>Jump to Section</h2>
+<ul>
+    <li><a href="#howto">How to Play</a></li>
+    <li><a href="#players">Current Top Players</a></li>
+    <li><a href="#brands">Racket Brands</a></li>
+</ul>
+
+<div class="tennis-ball"></div>
+
+<!-- MAIN LIST -->
+<ul>
+    <li>
+        <a href="#howto">How to Play</a>
+        <ol>
+            <li><a href="#serve">Serve</a></li>
+            <li><a href="#forehand">Forehand</a></li>
+            <li><a href="#backhand">Backhand</a></li>
+            <li><a href="#volley">Volley</a></li>
+        </ol>
+    </li>
+
+    <li>
+        <a href="#players">Current Top Players</a>
+        <ol>
+            <li>Sinner</li>
+            <li>Alcaraz</li>
+            <li>Zverev</li>
+        </ol>
+    </li>
+
+    <li>
+        <a href="#brands">Racket Brands</a>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Tennis_Serve.jpg">
+        <ol>
+            <li>Babolat</li>
+            <li>Wilson</li>
+            <li>Head</li>
+        </ol>
+    </li>
+</ul>
+
+<!-- SECTIONS -->
+
+<section id="howto">
+    <h2>How to Play</h2>
+
+    <h3 id="serve">Serve</h3>
+    <p>
+        The serve is the shot that starts every point in tennis and gives the player full control. 
+        It involves tossing the ball into the air and hitting it into the service box. :contentReference[oaicite:0]{index=0} 
+        A strong serve can immediately put your opponent on the defensive and set up the rest of the point.
+    </p>
+
+    <!-- Video -->
+    <iframe width="400" height="250"
+        src="https://www.youtube.com/embed/NDyuKqixhyc"
+        allowfullscreen>
+    </iframe>
+
+    <h3 id="forehand">Forehand</h3>
+    <p>
+        The forehand is one of the most common and powerful shots in tennis. 
+        It is performed by swinging the racket across the body with the palm facing forward. :contentReference[oaicite:1]{index=1} 
+        Many players rely on their forehand as their main weapon because it is usually easier to control and generate power.
+    </p>
+
+    <h3 id="backhand">Backhand</h3>
+    <p>
+        The backhand is hit on the opposite side of the body and can be performed with one or two hands. 
+        It is often considered more difficult than the forehand because it requires more coordination. :contentReference[oaicite:2]{index=2} 
+        A strong backhand allows players to handle shots that are hit to their non-dominant side.
+    </p>
+
+    <h3 id="volley">Volley</h3>
+    <p>
+        A volley is a shot where the player hits the ball before it bounces on the ground. 
+        It is typically used near the net and is considered an aggressive, offensive shot. :contentReference[oaicite:3]{index=3} 
+        Good volleys require quick reflexes and precise control to finish points effectively.
+    </p>
+</section>
+
+<section id="players">
+    <h2>Current Top Players</h2>
+
+    <h3>Sinner</h3>
+    <p>
+        Jannik Sinner is known for his powerful baseline game and consistency. 
+        He has quickly risen through the rankings due to his strong groundstrokes and mental focus. 
+        His ability to control rallies makes him one of the best young players in the world.
+    </p>
+
+    <h3>Alcaraz</h3>
+    <p>
+        Carlos Alcaraz is famous for his speed, athleticism, and aggressive style of play. 
+        He combines power with creativity, often using drop shots and quick net play. 
+        Many consider him the future of tennis due to his versatility and competitive mindset.
+    </p>
+
+    <h3>Zverev</h3>
+    <p>
+        Alexander Zverev is known for his strong serve and powerful two-handed backhand. 
+        His height gives him an advantage on serve and reach across the court. 
+        When playing at his best, he is capable of competing with any top player.
+    </p>
+</section>
+
+<section id="brands">
+    <h2>Racket Brands</h2>
+
+    <h3>Babolat</h3>
+    <p>
+        Babolat is a popular tennis brand known for producing high-performance rackets. 
+        Many professional players use Babolat rackets because of their power and spin capabilities. 
+        The brand is especially popular among aggressive baseline players.
+    </p>
+
+    <h3>Wilson</h3>
+    <p>
+        Wilson is one of the most recognized brands in tennis worldwide. 
+        It has been used by many legendary players and is known for quality and control. 
+        Wilson rackets are often favored by players who value precision and feel.
+    </p>
+
+    <h3>Head</h3>
+    <p>
+        Head produces a wide range of rackets designed for different skill levels. 
+        The brand is known for innovation and modern technology in racket design. 
+        Many professional and recreational players trust Head for its balance of power and control.
+    </p>
+</section>
+
+</body>
+</html>
